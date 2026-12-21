@@ -1,0 +1,6 @@
+{
+  "name": "RisetFlow Multi-Agent Research Management Studio",
+  "description": "Studio manajemen riset berbasis chat multi-agen AI untuk merancang metodologi, mengelola matriks pustaka, menganalisis research gap, dan menyusun draf laporan ilmiah IMRAD.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
